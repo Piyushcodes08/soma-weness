@@ -1,0 +1,6 @@
+{
+  "name": "Wellness Storefront",
+  "description": "A premium, responsive wellness and personal-care ecommerce store focused on relief, recovery, sleep, and daily care, featuring local state management for cart, wishlist, dynamic solution finder, and immersive micro-interactions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
